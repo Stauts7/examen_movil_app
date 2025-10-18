@@ -1,0 +1,59 @@
+name: examen_movil_app
+description: "Aplicación Flutter de examen móvil con Firebase y almacenamiento seguro."
+
+# Evita que se publique accidentalmente
+publish_to: 'none'
+
+# Versión y build
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.2 <4.0.0"
+
+# Dependencias principales
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management y utilitarios
+  provider: ^6.0.5
+  http: ^1.0.0
+  shared_preferences: ^2.1.0
+
+  # Firebase
+  firebase_core: ^4.2.0
+  firebase_auth: ^6.1.1
+
+  # Almacenamiento seguro
+  flutter_secure_storage: ^9.2.4
+
+  # Iconos
+  cupertino_icons: ^1.0.8
+
+# Dependencias de desarrollo
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# Configuración de Flutter
+flutter:
+  uses-material-design: true
+
+  # Assets (imágenes, íconos, etc.)
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  # Fuentes personalizadas
+  fonts:
+    - family: Schyler
+      fonts:
+        - asset: assets/fonts/Schyler-Regular.ttf
+        - asset: assets/fonts/Schyler-Italic.ttf
+          style: italic
+
+# Notas adicionales:
+# 1. Asegúrate de colocar tus archivos en las carpetas indicadas (assets/images y assets/fonts).
+# 2. Para flutter_secure_storage en Android, minSdk debe ser >=18.
+# 3. Para Firebase, no olvides agregar google-services.json (Android) y GoogleService-Info.plist (iOS).

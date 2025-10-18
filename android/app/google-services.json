@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "203131163531",
+    "project_id": "examen-movil-app",
+    "storage_bucket": "examen-movil-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:203131163531:android:51ce9c775d2366a27b958e",
+        "android_client_info": {
+          "package_name": "com.example.examen_movil_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7FGshsPK3Dkie-_AfBX5FrQNk6maAiHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
